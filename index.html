@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sad Albert Pro Max Ultra</title>
+<meta name="description" content="Introducing Sad Albert. 18. 19.5K posts. Sad until AGI.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sad Albert Pro Max Ultra">
+<meta property="og:description" content="The most emotionally advanced human ever posted. Sad until AGI.">
+<meta property="og:image" content="https://thefuturrjfhejh.github.io/sad-albert/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@SadAlbert10">
+<meta name="twitter:image" content="https://thefuturrjfhejh.github.io/sad-albert/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=11">
+</head>
+<body class="loading">
+
+<div id="loader" aria-label="Loading">
+  <svg viewBox="0 0 200 200" class="face-draw">
+    <circle cx="100" cy="100" r="84"/>
+    <path d="M70 74v14M130 74v14"/>
+    <path d="M66 142q34-34 68 0"/>
+  </svg>
+  <div class="load-num"><span id="loadPct">0</span>%</div>
+  <div class="load-label">loading sadness</div>
+</div>
+
+<div id="cursor" aria-hidden="true"></div>
+
+<header id="nav">
+  <a href="#top" class="brand">Sad Albert <em>Pro Max Ultra</em></a>
+  <nav>
+    <a href="#top">Overview</a>
+    <a href="#specs">Specs</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#studio">Studio</a>
+  </nav>
+  <div class="agi" title="AGI progress"><span class="agi-bar"><i id="agiFill"></i></span><b id="agiPct">AGI 0%</b></div>
+  <a class="pill" href="https://x.com/SadAlbert10" target="_blank" rel="noopener">Follow</a>
+</header>
+
+<main id="top">
+
+<!-- 1 · HERO: zoom through type, living painting, exploded view -->
+<section id="hero" class="scene">
+  <div class="stage">
+    <div id="world3d">
+      <div id="stack">
+        <div class="layer" data-z="0"><img src="assets/sky.webp" alt=""></div>
+        <div class="layer" data-z="1"><img src="assets/cloud.webp" alt="A crying cloud that says Sad Albert"><div id="tear"></div></div>
+        <div class="layer" data-z="2"><img src="assets/land.webp" alt=""><canvas id="fxFar"></canvas></div>
+        <div class="layer" data-z="3"><img src="assets/meadow.webp" alt=""><img src="assets/cat.webp" class="cat" alt="A small black cat watching the cloud"></div>
+        <div class="layer" data-z="4"><img src="assets/tree.webp" alt=""><canvas id="fxNear"></canvas></div>
+        <div class="layer light" data-z="5"><img src="assets/light.webp" alt=""></div>
+      </div>
+    </div>
+
+    <canvas id="typeMask"></canvas>
+
+    <div class="title-ui">
+      <p class="kicker">Introducing</p>
+      <h1 class="sr">Sad Albert Pro Max Ultra</h1>
+      <p class="promax grad">Pro Max Ultra.</p>
+      <p class="hint">Scroll. It gets worse.<span></span></p>
+    </div>
+
+    <div class="cap" data-from="0.27" data-to="0.37"><h2>18 years old.</h2><p>Factory settings: sad.</p></div>
+    <div class="cap" data-from="0.38" data-to="0.48"><h2>19.5K posts.</h2><p>Online since May 2021. No days off.</p></div>
+    <div class="cap" data-from="0.49" data-to="0.59"><h2>Sad until AGI.</h2><p>No refunds.</p></div>
+
+    <div class="explode-ui">
+      <h2>Five layers <br>of sadness.</h2>
+      <p>Painted entirely in code. Taken apart for science.</p>
+      <ol id="layerList">
+        <li><b>00</b>Sky<small>Aggressively blue. Suspicious.</small></li>
+        <li><b>01</b>The Cloud<small>Cries on schedule.</small></li>
+        <li><b>02</b>The Lake<small>Reflects. Unfortunately.</small></li>
+        <li><b>03</b>Meadow + Cat<small>The cat is the only one coping.</small></li>
+        <li><b>04</b>The Tree<small>Has seen things.</small></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · WHO AM I -->
+<section id="who" class="scene">
+  <div class="stage">
+    <p class="fill" id="fillText">Hi. I'm <em>Sad Albert</em>. I'm 18, and I live where the AI timeline never sleeps. I poke every new model until it does something ridiculous: paint a cloud that cries <img src="assets/cloud.webp" class="inl cl" alt="">, build a salvage ship with my name on it <img src="assets/ship.webp" class="inl sh" alt="">, draw an anime girl wearing my name <img src="assets/makima.webp" class="inl mk" alt="">. Then I <em>post it</em>. Am I okay? Define okay. I'm Sad Albert <em>until AGI</em>.</p>
+  </div>
+</section>
+
+<!-- 3 · THE CHIP -->
+<section id="specs" class="scene">
+  <div class="stage">
+    <canvas id="traces"></canvas>
+    <div class="chip-head"><h2><span class="grad">SA10.</span></h2><p>Our most emotional chip ever.</p></div>
+    <div id="chip">
+      <div class="die">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="62"/><path d="M80 78v12M120 78v12"/><path d="M76 132q24-24 48 0"/></svg>
+        <strong>SA10</strong><small>PRO MAX ULTRA</small>
+      </div>
+    </div>
+    <div class="spec s1"><b data-count="19.5" data-dec="1" data-suf="K">0</b><span>posts and counting</span></div>
+    <div class="spec s2"><b data-count="2.2" data-dec="1" data-suf="K+">0</b><span>followers on board</span></div>
+    <div class="spec s3"><b data-count="10" data-pre="~">0</b><span>posts a day, average</span></div>
+    <div class="spec s4"><b data-count="2021" data-from="1990">0</b><span>online since May</span></div>
+    <div class="spec s5"><b data-count="18">0</b><span>years old</span></div>
+    <div class="spec s6"><b data-count="99.9" data-dec="1" data-suf="%">0</b><span>of the way to AGI*</span></div>
+    <p class="fine">*Measured by vibes. Has been 99.9% for a while.</p>
+  </div>
+</section>
+
+<!-- 4 · WORLDS: shader transitions -->
+<section id="worlds" class="scene">
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <div class="hud" aria-hidden="true">
+      <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+      <span class="hud-a">REC ● CINEMATIC MODE</span>
+      <span class="hud-b" id="hudNum">WORLD 01 / 04</span>
+      <span class="hud-c" id="hudTime">00:00:00:00</span>
+    </div>
+    <div class="wtext" data-i="0"><h2>Ocean Drive.</h2><p>Neon, palm trees, and my name on a blimp.</p></div>
+    <div class="wtext" data-i="1"><h2>Bottled Storm.</h2><p>A whole sea, a lighthouse and one bad mood.</p></div>
+    <div class="wtext" data-i="2"><h2>Alien Airways.</h2><p>Fly Sad Albert10. Ringed planet views included.</p></div>
+    <div class="wtext" data-i="3"><h2>In Orbit.</h2><p>Four engines. Still not far enough from my feelings.</p></div>
+  </div>
+</section>
+
+<!-- 5 · THE FLEET -->
+<section id="fleet" class="scene">
+  <div class="stage">
+    <canvas id="city"></canvas>
+    <div class="giant" id="giant">SALVAGE DIVISION · SALVAGE DIVISION ·</div>
+    <canvas id="thrust"></canvas>
+    <img src="assets/ship.webp" id="ship" alt="The Sad Albert Salvage Division ship">
+    <div class="fleet-copy">
+      <h2>The fleet.</h2>
+      <p>We recover feelings from deprecated models.</p>
+      <ul><li><b>2</b>crew on deck</li><li><b>2</b>tail fins</li><li><b>∞</b>feelings recovered</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · STUDIO -->
+<section id="studio">
+  <div class="head reveal">
+    <h2><span class="grad">Pro Sketch.</span></h2>
+    <p>Drag to develop. Pencil on one side, full colour on the other.</p>
+  </div>
+  <div class="duo">
+    <div class="compare reveal" id="compare">
+      <img src="assets/makima.webp" alt="Anime portrait in colour with a Sad Albert shirt" loading="lazy">
+      <img src="assets/makima-pencil.webp" alt="The same portrait in pencil" class="top" loading="lazy">
+      <div class="handle"><span>‹ ›</span></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare pencil and colour">
+    </div>
+    <figure class="reel reveal">
+      <video src="assets/speedpaint.mp4" poster="assets/speedpaint.jpg" muted loop playsinline preload="none"></video>
+      <figcaption>59 seconds, first line to last highlight.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="gallery" class="scene">
+  <div class="stage">
+    <div class="track" id="track">
+      <div class="g-title"><h2>Mood board.<br><span class="grad">Literally.</span></h2><p>Keep scrolling →</p></div>
+      <figure class="card"><img src="assets/sakura.webp" alt="Girl under cherry blossoms in a Sad Albert hoodie" loading="lazy"><figcaption><b>Sakura</b>Spring, but make it wistful.</figcaption></figure>
+      <figure class="card"><img src="assets/rain-girl.webp" alt="Girl with a red umbrella in the rain" loading="lazy"><figcaption><b>Rain Check</b>Umbrella optional. Sadness included.</figcaption></figure>
+      <figure class="card"><img src="assets/earth.webp" alt="A ringed sister planet to Earth" loading="lazy"><figcaption><b>Sister Earth</b>A second planet. Also sad.</figcaption></figure>
+      <figure class="card"><img src="assets/panda.webp" alt="A panda cub" loading="lazy"><figcaption><b>The Intern</b>Even the panda is waiting for AGI.</figcaption></figure>
+      <figure class="card wide"><img src="assets/safari.webp" alt="Safari truck concept with Sad Albert livery" loading="lazy"><figcaption><b>Safari Truck</b>Fan concept. Fully unofficial.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · BENTO -->
+<section id="bento">
+  <div class="head reveal"><h2>Everything.<br><span class="grad">At a glance.</span></h2></div>
+  <div class="grid">
+    <article class="tile t-agi"><div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="bg"/><circle cx="60" cy="60" r="52" class="fg"/></svg><b>99.9<small>%</small></b></div><h3>Until AGI.</h3><p>That's the whole contract.</p></article>
+    <article class="tile t-tibo"><blockquote>“Don't be sad albert,<br>I'm here”</blockquote><p>Tibo · <a href="https://x.com/thsottiaux" target="_blank" rel="noopener">@thsottiaux</a> · 11 Sep 2026</p></article>
+    <article class="tile t-vid"><video src="assets/heaven.mp4" poster="assets/heaven.jpg" muted loop playsinline preload="none"></video><h3>Voxel Heaven</h3></article>
+    <article class="tile t-posts"><h3 class="num grad">19.5K</h3><p>posts. Touching grass is on the roadmap.</p></article>
+    <article class="tile t-bio"><p class="big">“GPT 6.2 Astra and Opus-5.5 are <span class="grad">baby AGI</span>.”</p><p>from the bio</p></article>
+    <article class="tile t-cat"><img src="assets/cat.webp" alt="" loading="lazy"><h3>Chief Emotional Officer</h3><p>Does not take meetings.</p></article>
+    <article class="tile t-cooked"><p class="type" id="typer">how cooked is openai?</p></article>
+    <article class="tile t-back"><p class="huge">OpenAI<br>is so<br><span class="grad">back.</span></p></article>
+    <article class="tile t-cat2"><h3>Science &amp; Technology</h3><p>Officially. Emotionally, it's weather.</p></article>
+    <article class="tile"><h3 class="num">2.2K<span class="grad">+</span></h3><p>people watching this unfold.</p></article>
+    <article class="tile t-day"><h3 class="num">~10</h3><p>posts a day. Hydration unknown.</p></article>
+    <article class="tile t-tear"><div class="drops"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Tear resistance:<br>none.</h3></article>
+  </div>
+</section>
+
+<!-- 8 · UMBRELLA -->
+<section id="rain">
+  <canvas id="rainFx"></canvas>
+  <div class="rain-ui">
+    <h2>Rain resistance.<br><span class="grad">Sold separately.</span></h2>
+    <svg id="mood" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84"/><path d="M70 72v16M130 72v16"/><path id="mouth" d="M66 142Q100 108 134 142"/></svg>
+    <p id="moodText">Your pointer is an umbrella. Keep me dry.</p>
+    <button id="cheer" data-hover>Cheer up</button>
+  </div>
+</section>
+
+<!-- 9 · COMPARE -->
+<section id="models">
+  <div class="head reveal"><h2>Which Sad Albert<br>is right for you?</h2></div>
+  <div class="models reveal">
+    <div class="model"><h3>Sad Albert</h3><dl><dt>Mood</dt><dd>Sad</dd><dt>Hot takes</dt><dd>Daily</dd><dt>Cat</dt><dd>Sold separately</dd><dt>Price</dt><dd>Free</dd></dl></div>
+    <div class="model"><h3>Sad Albert Pro</h3><dl><dt>Mood</dt><dd>Sadder</dd><dt>Hot takes</dt><dd>Hourly</dd><dt>Cat</dt><dd>Rental</dd><dt>Price</dt><dd>Free</dd></dl></div>
+    <div class="model best"><span class="tag">That's me</span><h3>Pro Max Ultra</h3><dl><dt>Mood</dt><dd>Sad until AGI</dd><dt>Hot takes</dt><dd>~10 posts a day</dd><dt>Cat</dt><dd>Included</dd><dt>Price</dt><dd>One follow</dd></dl></div>
+  </div>
+</section>
+
+<!-- 10 · ONE MORE THING -->
+<section id="more" class="scene">
+  <div class="stage">
+    <h2 class="omt" id="omt">One more thing.</h2>
+    <div class="finale" id="finale">
+      <img class="blur" src="assets/heaven-blur.jpg" alt="" loading="lazy">
+      <video class="main" src="assets/heaven.mp4" poster="assets/heaven.jpg" muted loop playsinline preload="none"></video>
+      <div class="cta">
+        <h2>It's me.<br>Come say hi.</h2>
+        <a class="btn magnetic" href="https://x.com/SadAlbert10" target="_blank" rel="noopener" data-hover>Follow @SadAlbert10</a>
+        <div class="row"><a id="share" href="#" target="_blank" rel="noopener" data-hover>Share on X</a><a href="#top" data-hover>Replay ↑</a></div>
+        <p class="legal">Art, renders and chaos directed by Sad Albert, built with code and AI. Not affiliated with any company named here, or with happiness.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="main.js?v=11"></script>
+<script src="worlds.js?v=11"></script>
+</body>
+</html>
